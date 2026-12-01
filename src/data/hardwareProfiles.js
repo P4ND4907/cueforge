@@ -1,4 +1,13 @@
 export const hardwareProfiles = {
+  simgotEm6l: {
+    id: 'simgotEm6l',
+    label: 'Linsoul SIMGOT EM6L Phoenix',
+    kind: 'output',
+    match: /simgot|em6l/i,
+    strengths: ['detail', 'fast transients', 'measured AutoEq correction available'],
+    risks: ['treble fatigue on long sessions', 'fit-dependent bass seal'],
+    setupTip: 'Load the Game Switch Pack: measured base correction first, then the per-game layer for the title you are playing.'
+  },
   genericIem: {
     id: 'genericIem',
     label: 'Generic IEM / DAC',
